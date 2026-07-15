@@ -1,0 +1,295 @@
+/* ===========================
+   CSS VARIABLES
+=========================== */
+
+:root{
+    --primary:#2563eb;
+    --secondary:#0f172a;
+    --background:#ffffff;
+    --card:#f8fafc;
+    --text:#1e293b;
+    --border:#dbeafe;
+    --shadow:0 8px 25px rgba(0,0,0,.1);
+}
+
+/* Dark Mode */
+
+@media (prefers-color-scheme: dark){
+
+:root{
+
+--primary:#60a5fa;
+--secondary:#ffffff;
+--background:#0f172a;
+--card:#1e293b;
+--text:#f8fafc;
+--border:#334155;
+
+}
+
+}
+
+/* ===========================
+ RESET
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:Arial,Helvetica,sans-serif;
+background:var(--background);
+color:var(--text);
+line-height:1.7;
+
+}
+
+/* ===========================
+ HEADER
+=========================== */
+
+header{
+
+background:var(--secondary);
+padding:20px;
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+
+}
+
+nav h1{
+
+color:white;
+
+}
+
+nav ul{
+
+display:flex;
+gap:20px;
+list-style:none;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+nav a:hover{
+
+color:var(--primary);
+
+}
+
+/* ===========================
+ HERO
+=========================== */
+
+#home{
+
+display:grid;
+place-items:center;
+text-align:center;
+padding:80px 20px;
+
+}
+
+#home h2{
+
+font-size:2.3rem;
+margin-bottom:15px;
+
+}
+
+#home p{
+
+max-width:700px;
+margin-bottom:30px;
+
+}
+
+#home a{
+
+background:var(--primary);
+padding:12px 24px;
+border-radius:8px;
+color:white;
+text-decoration:none;
+
+}
+
+/* ===========================
+ SECTIONS
+=========================== */
+
+section{
+
+padding:60px 20px;
+
+}
+
+section h2{
+
+text-align:center;
+margin-bottom:30px;
+
+}
+
+/* ===========================
+ SKILLS
+=========================== */
+
+#skills ul{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+list-style:none;
+
+}
+
+#skills li{
+
+background:var(--card);
+padding:15px 25px;
+border-radius:8px;
+box-shadow:var(--shadow);
+
+}
+
+/* ===========================
+ PROJECTS
+=========================== */
+
+#projects{
+
+display:grid;
+grid-template-columns:1fr;
+gap:25px;
+
+}
+
+article{
+
+background:var(--card);
+padding:25px;
+border-radius:12px;
+box-shadow:var(--shadow);
+
+}
+
+/* ===========================
+ CONTACT
+=========================== */
+
+form{
+
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:600px;
+margin:auto;
+
+}
+
+input,
+textarea{
+
+padding:12px;
+border:1px solid var(--border);
+border-radius:8px;
+font-size:16px;
+
+}
+
+button{
+
+padding:14px;
+background:var(--primary);
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+opacity:.9;
+
+}
+
+/* ===========================
+ FOOTER
+=========================== */
+
+footer{
+
+background:var(--secondary);
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+
+}
+
+/* ===========================
+ TABLET
+=========================== */
+
+@media(min-width:768px){
+
+#projects{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/* ===========================
+ DESKTOP
+=========================== */
+
+@media(min-width:1024px){
+
+main{
+
+max-width:1200px;
+margin:auto;
+
+}
+
+#projects{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+#home h2{
+
+font-size:3.5rem;
+
+}
+
+}
